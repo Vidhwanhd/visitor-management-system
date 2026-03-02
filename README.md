@@ -2,17 +2,18 @@
 
 ## 📌 Overview
 
-Visitor Management System is a RESTful microservice built using Spring Boot 3.x and Java 17+.  
+Visitor Management System is a RESTful microservice built using Spring Boot 3.x and Java 17+.
+
 It allows offices or apartments to manage visitor records with full CRUD functionality.
 
 The system supports:
 
-- Create visitor
-- Retrieve all visitors
-- Retrieve visitor by ID
-- Update visitor
-- Delete visitor
-- Search visitor by last name
+- Create Visitor
+- Retrieve All Visitors
+- Retrieve Visitor by ID
+- Update Visitor
+- Delete Visitor
+- Search Visitor by Last Name
 
 The project follows a layered architecture with proper validation and global exception handling.
 
@@ -26,7 +27,7 @@ The project follows a layered architecture with proper validation and global exc
 - H2 In-Memory Database
 - Maven
 - Lombok
-- Bootstrap (Frontend UI)
+- Swagger (SpringDoc OpenAPI)
 - REST API
 
 ---
@@ -48,6 +49,7 @@ The application follows a clean layered structure:
 ```
 com.assignment.visitormanagement
 │
+├── config
 ├── controller
 ├── service
 ├── repository
@@ -60,17 +62,22 @@ com.assignment.visitormanagement
 
 ## ▶ How to Run the Application
 
-### 1️⃣ Clone the project
+### 1️⃣ Clone the Repository
+
 ```
-git clone <your-repository-url>
+git clone https://github.com/Vidhwanhd/visitor-management-system.git
 ```
 
-### 2️⃣ Navigate to project folder
+### 2️⃣ Navigate to Project Folder
+
 ```
 cd visitormanagement
 ```
 
-### 3️⃣ Run using Maven
+### 3️⃣ Run the Application
+
+Using Maven:
+
 ```
 mvn spring-boot:run
 ```
@@ -85,7 +92,7 @@ Run `VisitorManagementApplication.java` directly from your IDE.
 
 | Feature | URL |
 |----------|------|
-| Frontend UI | http://localhost:8080 |
+| Swagger UI | http://localhost:8080/swagger-ui/index.html |
 | Get All Visitors | http://localhost:8080/api/visitors |
 | H2 Console | http://localhost:8080/h2-console |
 
@@ -136,15 +143,5 @@ Run `VisitorManagementApplication.java` directly from your IDE.
 - Global exception handling
 - Proper HTTP status codes
 - Clean layered architecture
-- Simple Bootstrap-based frontend
-
----
-
-## 🔮 Future Improvements
-
-- Pagination & Sorting
-- Swagger API Documentation
-- JWT Authentication
-- MySQL/PostgreSQL Integration
-- Docker Deployment
+- Swagger API documentation
 
